@@ -308,6 +308,9 @@
           pending_ld, pending_bgd, pending_dp, active_trips,
           total_vehicles: db.vehicles.length,
           ready_vehicles: db.vehicles.filter(v => v.trang_thai === "san_sang").length,
+          
+fuel_alert_count: fuel_alerts.length, expiring_count: expiring_vehicles.length,
+
           alerts_count: expiring_vehicles.length + fuel_alerts.length,
         },
         expiring_vehicles, fuel_alerts,
